@@ -1,5 +1,12 @@
 <?php
 
+/**
+ * ⚠️ CRITICAL: Force PHP timezone to Asia/Makassar (WITA)
+ * This MUST be set BEFORE any Laravel code runs to ensure
+ * all date() and time() functions use the correct timezone
+ */
+date_default_timezone_set('Asia/Makassar');
+
 use Illuminate\Http\Request;
 
 define('LARAVEL_START', microtime(true));
